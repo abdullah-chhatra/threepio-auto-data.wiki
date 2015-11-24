@@ -4,6 +4,6 @@ Hand coding value objects that implements Parcelable to pass around Activities o
 
 Visit following wiki pages to know how to use the library:
 
-* Add library to your project.
-* Auto generate Parcelable class.
-* Auto generate JSON parsable class.
+* [Add library to your project](https://github.com/abdullah-chhatra/threepio-auto-data/wiki/Adding-library-to-your-project)
+* Auto generate Parcelable class
+* Auto generate JSON parsable class
