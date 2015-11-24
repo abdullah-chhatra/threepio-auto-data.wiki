@@ -7,3 +7,4 @@ Visit following wiki pages to know how to use the library:
 * [Add library to your project](https://github.com/abdullah-chhatra/threepio-auto-data/wiki/Adding-library-to-your-project)
 * Auto generate Parcelable class
 * Auto generate JSON parsable class
+* Code generation options
