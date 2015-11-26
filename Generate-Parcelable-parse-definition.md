@@ -4,7 +4,7 @@ No wait, there is a bit more. The generated class is derived from the annotated 
 
 Let's see an example:
 
-```
+```Java
 @AutoParcel
 public class UserBase {
 
@@ -32,7 +32,7 @@ public class UserBase {
 
 After compiling the project below class will be generated:
 
-```
+```Java
 public class User extends UserBase implements Parcelable
 {
     public User() {
@@ -80,7 +80,7 @@ public class User extends UserBase implements Parcelable
 
 Use the generated class where ever you intend to use your class. 
 
-```
+```Java
 User user = new User(firstName, lastName, age);
 user.addTag("tag1");
 
@@ -88,7 +88,7 @@ Intent intent = new Intent(this, SomeActivity.class);
 intent.putExtra("user", user);
 ```
 
-```
+```Java
 User user = getIntent().getParcelableExtra("user");
 ```
 
