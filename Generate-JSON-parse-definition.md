@@ -122,7 +122,7 @@ By default the name of field is used as key for generating parse definition, how
 int age;
 ```
 
-It is also possible to change project wide key generation for parse definition. Please check code generation options.
+It is also possible to change project wide key generation for parse definition. Please check [code generation options](https://github.com/abdullah-chhatra/threepio-auto-data/wiki/Code-generation-options#json-key-generation).
 
 #### Optional fields
 By default all the fields are required, however it is possible to specify a field optional using `optional` option of `@JsonField`.
