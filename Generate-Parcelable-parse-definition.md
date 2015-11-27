@@ -119,7 +119,17 @@ The annotated class must have a no argument constructor in order to work with th
 You can listen to parse events i.e. end of encode or decode by implementing `ParcelListener`  interface in your class. Here you have a chance to do some post processing or handle encode and decode of fields with complex datatype.
 
 ```Java
+@AutoParcel
 public class UserBase implements ParcelListener {
+    
+    @Override
+    public void onReadParcel(Parcel in) {
+         //Custom processing
+    }
 
+    @Override
+    public void onWriteParcel(Parcel out, int flags) {
+         //Custom processing
+    }
 }
 ```
