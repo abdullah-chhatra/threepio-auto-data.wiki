@@ -1,6 +1,6 @@
 Annotate the class that you want to generate `Parcelable` parse definition with annotation `AutoParcel` and recompile the application. That's basically it!
 
-No wait, there is a bit more. The generated class is derived from the annotated class with different name. By default the annotated class should end with suffix `Base` and the generated class will have name without the suffix `Base`. For example if the annotated class has name `UserBase` then generated class will have name `User`. For reason why such a behavior please check out here. You may not like this behavior, in that case you can control the naming of generated class using code generation options.
+No wait, there is a bit more. The generated class is derived from the annotated class with different name. By default the annotated class should end with suffix `Base` and the generated class will have name without the suffix `Base`. For example if the annotated class has name `UserBase` then generated class will have name `User`. For reason why such a behavior please check out here. You may not like this behavior, in that case you can control the naming of generated class using [code generation options](https://github.com/abdullah-chhatra/threepio-auto-data/wiki/Code-generation-options).
 
 Let's see an example:
 
