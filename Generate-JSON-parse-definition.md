@@ -93,6 +93,8 @@ User user = new User(jsonObject);
 JSONObject userJson = user.toJson();
 ```
 
+The annotated class must have a no argument constructor in order to work with this library.
+
 ###Restriction on class fields
 Fields with `private`, `static`, `final` and/or `transient` modifiers are not allowed.
 
@@ -109,7 +111,7 @@ Following types are supported as of now:
 3. Instance, array and list of classes implementing `JsonParsable` interface.
 
 ### Constructors
-All the constructors of base class will have a forwarding counterpart in the generated class. This will allow the ease of creation as intended. You can see from the example given: constructor `UserBase(String, String, int)` has a forwarding counterpart in generated class as `User((String, String, int)`.
+All the constructors of base class will have a forwarding counterpart in the generated class. This will allow the ease of creation as intended. You can see from the example given: constructor `UserBase(String, int)` has a forwarding counterpart in generated class as `User(String, int)`.
 
 ### JSON field options
 #### JSON key
@@ -136,4 +138,3 @@ List<String> tags;
 In case fields of supported primitive and String types a `defaultValue` could also be specified that will be assigned to the field if corresponding key is not present in JSON. Specifying `defaultValue` for other types has no effect. In such case `null` value will be assigned to the field if corresponding key is not present in JSON.
 
 If key corresponding to required filed is not present in JSON a `JSONException` will be thrown at run time. 
-
