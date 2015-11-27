@@ -138,3 +138,25 @@ List<String> tags;
 In case fields of supported primitive and String types a `defaultValue` could also be specified that will be assigned to the field if corresponding key is not present in JSON. Specifying `defaultValue` for other types has no effect. In such case `null` value will be assigned to the field if corresponding key is not present in JSON.
 
 If key corresponding to required filed is not present in JSON a `JSONException` will be thrown at run time. 
+
+### Custom processing
+You can listen to parse events i.e. end of encode or decode by implementing `JsonParseListener`  interface in your class. Here you have a chance to do some post processing or handle encode and decode of fields with complex datatype.
+
+```Java
+@AutoJson
+public class UserBase implements JsonParseListener {
+    @Override
+    public void onReadJson(JSONObject in) throws JSONException {
+        //Custom processing
+    }
+
+    @Override
+    public void onWriteJson(JSONObject out) throws JSONException {
+        //Custom processing
+    }
+}
+```
+
+#### AutoJson with AutoParcel
+
+It is possible to apply `@AutoJson` and `@AutoParcel` annotation to a class. This will generate both Parcelable and JSON parse definition in single derived class.
