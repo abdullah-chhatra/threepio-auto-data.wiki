@@ -115,3 +115,11 @@ All the constructors of base class will have a forwarding counterpart in the gen
 
 The annotated class must have a no argument constructor in order to work with this library.
  
+### Custom processing
+You can listen to parse events i.e. end of encode or decode by implementing `ParcelListener`  interface in your class. Here you have a chance to do some post processing or handle encode and decode of fields with complex datatype.
+
+```Java
+public class UserBase implements ParcelListener {
+
+}
+```
