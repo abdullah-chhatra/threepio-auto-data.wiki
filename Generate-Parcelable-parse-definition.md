@@ -133,3 +133,7 @@ public class UserBase implements ParcelListener {
     }
 }
 ```
+
+#### AutoJson with AutoParcel
+
+It is possible to apply `@AutoJson` and `@AutoParcel` annotation to a class. This will generate both Parcelable and JSON parse definition in single derived class.
