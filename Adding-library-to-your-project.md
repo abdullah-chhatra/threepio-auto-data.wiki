@@ -29,7 +29,7 @@ in `dependencies` add following lines:
 ```Gradel
 dependencies {
     // Other dependencies...
-    compile 'com.abdullah.threepio:auto-parcel:1.0.0'
+    compile 'com.abdullah.threepio:auto-data:1.0.0'
     apt 'com.abdullah.threepio:code-generator:1.0.0'
 }
 ```
